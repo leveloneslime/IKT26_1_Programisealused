@@ -39,6 +39,12 @@
                 }
                 Console.WriteLine();
             }
+
+            Console.WriteLine("------");
+            double area = Math.PI * radius * radius;
+            Console.WriteLine("ringi pindala on " + area);
+            double circumferance = 2 * Math.PI * radius;
+            Console.WriteLine("ringi ümbermõõt" + circumferance);
         }
     }
 }
